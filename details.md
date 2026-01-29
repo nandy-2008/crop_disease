@@ -1,49 +1,79 @@
-TEAM ID : PY014
-TEAM LEADER NAME : NANDHINI L            
-DEPT : AI&DS - B 
-HOSTELLER
-GENDER : FEMALE
-REG NO : 711725UAD206
-KITE EMAIL ID : nandhini.l_25ad@kgkite.ac.in
-GITHUB ID : nandy-2008
-PHONE NO : 8682975512 
-TEAM MEMBER NAME 1 : SAFRIN S           
-DEPT : AI&DS - B
-HOSTELLER
-GENDER : FEMALE 
-REG NO : 711725UAD234
-KITE EMAIL ID : safrin.s_25ad@kgkite.ac.in
-GITHUB : safrin2007
-PHONE NO : 8489662950 
-TEAM MEMBER NAME 2 : POOJA SRI.B        
-DEPT : AI&DS - B
-DAY SCHOLAR
-GENDER : FEMALE
-REG NO : 711725UAD214
-KITE EMAIL ID : poojasri.b_25ad@kgkite.ac.in
-GITHUB ID : POOJASRI-GIT
-PHONE NO : 8122834116 
-TEAM MEMBER NAME 3 : SUDHARSHAN R       
-DEPT : CSE - B
-HOSTELLER
-GENDER : MALE
-REG NO : 711725UCS243
-KITE EMAIL ID : sudharshan.r_25cs@kgkite.ac.in
-GITHUB ID : sudharshan-ravikumar
-PHONE NO : 8072790028
-TEAM MEMBER NAME 4 : AKILESHWARAN M    
-DEPT : AI&ML - A 
-HOSTELLER
-GENDER : MALE
-REG NO : 711725UAM105
-KITE EMAIL ID : akileshwaran.m_25am@kgkite.ac.in
-GITHUB : akileshwaran-maker17
-PHONE NO : 9894506199
-TEAM MEMBER NAME 5 : GOKULNATH P        
-DEPT : ECE - A 
-HOSTELLER
-GENDER : MALE
-REG NO : 711725UEC130
-KITE EMAIL ID : gokulnath.p_25ec@kgkite.ac.in
-GITHUB : gokulnathp25ec-byte
-PHONE NO : 9363450586
+# TEAM DETAILS
+
+## Team Leader
+
+* **Name:** NANDHINI L
+* **Department:** AI & DS - B
+* **Hosteller / Day Scholar:** Hosteller
+* **Gender:** Female
+* **Register Number:** 711725UAD206
+* **KITE Email ID:** [nandhini.l_25ad@kgkite.ac.in](mailto:nandhini.l_25ad@kgkite.ac.in)
+* **GitHub ID:** nandy-2008
+* **Phone Number:** 8682975512
+
+---
+
+## Team Members
+
+### Team Member 1
+
+* **Name:** SAFRIN S
+* **Department:** AI & DS - B
+* **Hosteller / Day Scholar:** Hosteller
+* **Gender:** Female
+* **Register Number:** 711725UAD234
+* **KITE Email ID:** [safrin.s_25ad@kgkite.ac.in](mailto:safrin.s_25ad@kgkite.ac.in)
+* **GitHub ID:** safrin2007
+* **Phone Number:** 8489662950
+
+---
+
+### Team Member 2
+
+* **Name:** POOJA SRI B
+* **Department:** AI & DS - B
+* **Hosteller / Day Scholar:** Day Scholar
+* **Gender:** Female
+* **Register Number:** 711725UAD214
+* **KITE Email ID:** [poojasri.b_25ad@kgkite.ac.in](mailto:poojasri.b_25ad@kgkite.ac.in)
+* **GitHub ID:** POOJASRI-GIT
+* **Phone Number:** 8122834116
+
+---
+
+### Team Member 3
+
+* **Name:** SUDHARSHAN R
+* **Department:** CSE - B
+* **Hosteller / Day Scholar:** Hosteller
+* **Gender:** Male
+* **Register Number:** 711725UCS243
+* **KITE Email ID:** [sudharshan.r_25cs@kgkite.ac.in](mailto:sudharshan.r_25cs@kgkite.ac.in)
+* **GitHub ID:** sudharshan-ravikumar
+* **Phone Number:** 8072790028
+
+---
+
+### Team Member 4
+
+* **Name:** AKILESHWARAN M
+* **Department:** AI & ML - A
+* **Hosteller / Day Scholar:** Hosteller
+* **Gender:** Male
+* **Register Number:** 711725UAM105
+* **KITE Email ID:** [akileshwaran.m_25am@kgkite.ac.in](mailto:akileshwaran.m_25am@kgkite.ac.in)
+* **GitHub ID:** akileshwaran-maker17
+* **Phone Number:** 9894506199
+
+---
+
+### Team Member 5
+
+* **Name:** GOKULNATH P
+* **Department:** ECE - A
+* **Hosteller / Day Scholar:** Hosteller
+* **Gender:** Male
+* **Register Number:** 711725UEC130
+* **KITE Email ID:** [gokulnath.p_25ec@kgkite.ac.in](mailto:gokulnath.p_25ec@kgkite.ac.in)
+* **GitHub ID:** gokulnathp25ec-byte
+* **Phone Number:** 9363450586
